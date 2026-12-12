@@ -4,25 +4,23 @@
 
 Free Disability Benefits Kit — a free, fillable, printable paperwork kit for adults in the United States applying for Social Security disability benefits (SSDI or SSI). Produced by Asdale Dynamics, LLC. Education only — not medical advice.
 
-Files built:
-
-**HTML forms** (fillable in any browser, print cleanly with `@media print` styles, a Print button, and credit/disclaimer footer):
-- `html/symptom-log.html` — dated daily symptom log with severity, duration, triggers, what helped, notes, and a weekly review.
+**HTML forms** (fillable in any browser, print cleanly with `@media print` styles, a Print button, credit footer, education-only notice):
+- `html/symptom-log.html` — dated daily symptom log (severity 1–10, duration, triggers, what helped, notes, weekly review).
 - `html/doctor-letter-tracker.html` — tracks doctor/records requests: date requested, provider, type, needed-by date, status, follow-up, received date, filed checkbox.
 - `html/application-checklist.html` — four-phase checklist (get ready, complete the application, after you apply, if you are denied) with checkboxes and submission date/confirmation fields.
 - `html/appeal-letter.html` — fillable appeal letter template for a denied claim.
 - `html/appeal-request.html` — fillable appeal request form (reconsideration / hearing / Appeals Council / other).
 
-**Markdown guides** (each over 3000 words, plain English, education only):
-- `markdown/symptom-log.md`
-- `markdown/doctor-letter-tracker.md`
-- `markdown/application-checklist.md`
-- `markdown/appeal-templates.md`
+**Markdown guides** (each over 3000 words, plain English, step-by-step, education only):
+- `markdown/symptom-log.md` (3051 words)
+- `markdown/doctor-letter-tracker.md` (3126 words)
+- `markdown/application-checklist.md` (3056 words)
+- `markdown/appeal-templates.md` (3163 words)
 
 **Project files:**
-- `README.md` — kit overview, Usage section with copy-paste commands, credit to Asdale Dynamics, LLC, license.
+- `README.md` — kit overview, Usage section with copy-paste commands, who it's for, important notices, credit to Asdale Dynamics, LLC, license.
 - `LICENSE` — MIT License, copyright line exactly `Copyright (c) 2026 Asdale Dynamics, LLC`.
-- `package.json` — test script `node --test`.
+- `package.json` — test script `node --test`, `"type": "module"`.
 - `test/kit.test.js` — offline test suite (10 tests).
 - `idea.md` — idea record with `VERDICT: BUILD`.
 - `STATUS.md` — this file.
@@ -72,7 +70,7 @@ Tests cover:
 - package.json defines a `node --test` test script.
 - All five HTML forms and four Markdown guides exist.
 - Each HTML page has `<!DOCTYPE html>`, `<html>`, fillable form controls, `@media print` styles, a print action, Asdale Dynamics, LLC credit, and the education-only notice.
-- Each Markdown guide has 3000+ words (symptom-log 3051, doctor-letter-tracker 3126, application-checklist 3056, appeal-templates 3163).
+- Each Markdown guide has 3000+ words.
 - No stubs, TODOs, or placeholder content in any project file.
 - All local links in Markdown and HTML point to existing files (no broken links, no external URLs in form navigation).
 
@@ -85,3 +83,7 @@ Node version: v20.19.2. npm version: 11.21.1.
 - Appeal deadlines are strict (usually 60 days from a denial letter); users must track and meet them themselves.
 - The HTML forms are static files with no data storage; nothing is saved online or sent anywhere. Users must keep their own printed or saved copies.
 - No build step, bundler, or framework is used; forms are plain HTML/CSS.
+
+## Git
+
+Initialized locally and committed as `2e3f903` (root commit) plus a follow-up commit for README improvements. No remote repository created. Nothing pushed.
