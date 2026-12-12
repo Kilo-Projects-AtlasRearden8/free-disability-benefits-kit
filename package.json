@@ -1,0 +1,17 @@
+{
+  "name": "free-disability-benefits-kit",
+  "version": "1.0.0",
+  "description": "Free fillable, printable paperwork kit for adults applying for SSDI/SSI disability benefits. Education only.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor-Letter Tracker - Free Disability Benefits Kit</title>
+<meta name="description" content="Free fillable, printable doctor-letter tracker for adults applying for SSDI/SSI disability benefits. Education only.">
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #2563eb;
+    --paper-bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.5;
+    margin: 0;
+    padding: 18px 22px;
+    font-size: 12.5px;
+    background: #fafafa;
+  }
+  .kit-credit {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+  }
+  .kit-credit b { color: var(--ink); }
+  h1 {
+    font-size: 20px;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0 0 16px 0;
+  }
+  .notice {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    padding: 8px 10px;
+    font-size: 10.5px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  .notice b { color: #78350f; }
+  .patient-info {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    background: var(--paper-bg);
+  }
+  .patient-info h2 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  .field-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .field {
+    flex: 1 1 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .field label {
+    font-size: 9.5px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .field input {
+    font-size: 11.5px;
+    padding: 5px 8px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--paper-bg);
+    min-height: 30px;
+  }
+  .field input:focus { border-color: var(--accent); outline: 2px solid rgba(37,99,235,0.2); }
+  .log-title {
+    font-size: 13px;
+    margin: 18px 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  table.log {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    background: var(--paper-bg);
+  }
+  table.log th {
+    background: #f3f4f6;
+    border: 1px solid var(--line);
+    padding: 6px 8px;
+    font-size: 9.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    text-align: left;
+  }
+  table.log td {
+    border: 1px solid var(--line);
+    padding: 7px 8px;
+    font-size: 11.5px;
+    height: 46px;
+    vertical-align: top;
+  }
+  table.log td input, table.log td textarea, table.log td select {
+    width: 100%;
+    border: none;
+    font: inherit;
+    font-size: 11.5px;
+    background: transparent;
+    padding: 2px 0;
+    resize: vertical;
+  }
+  table.log td input:focus, table.log td textarea:focus, table.log td select:focus { outline: none; }
+  .steps {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    background: var(--paper-bg);
+    margin-bottom: 14px;
+  }
+  .steps h2 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  .steps ol { margin: 0 0 0 16px; padding: 0; }
+  .steps li { font-size: 11px; color: var(--ink); margin-bottom: 5px; line-height: 1.45; }
+  .steps li b { color: var(--accent); }
+  .signoff {
+    margin-top: 20px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .signoff .field { flex: 1 1 200px; }
+  footer {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 9px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer b { color: var(--ink); }
+  @media print {
+    body { background: white; padding: 0; font-size: 11px; }
+    .kit-credit { border-bottom: 1px solid #000; padding-bottom: 6px; margin-bottom: 12px; }
+    .notice, input, textarea, select { background: white !important; color: #000 !important; border-color: #000 !important; }
+    table.log td { border-color: #000 !important; height: 52px; }
+    table.log th { background: #e5e7eb !important; border-color: #000 !important; color: #000; }
+    .steps { border-color: #000 !important; page-break-inside: avoid; }
+    table.log { page-break-inside: avoid; }
+    a { display: none; }
+    .no-print { display: none !important; }
+  }
+  .no-print { text-align: center; margin-top: 14px; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: #1d4ed8; }
+</style>
+</head>
+<body>
+
+<div class="kit-credit"><b>Asdale Dynamics, LLC</b> &middot; Free Disability Benefits Kit &middot; Education only &mdash; not medical advice</div>
+
+<h1>Doctor-Letter Tracker</h1>
+<p class="subtitle">Track every medical source statement, doctor letter, and records request you send out&mdash;so nothing falls through the cracks during your disability application.</p>
+
+<div class="notice"><b>Education only.</b> This tracker helps you organize your own paperwork. It does not replace advice from a doctor, disability representative, or attorney, and it does not guarantee any benefit outcome.</div>
+
+<div class="patient-info">
+  <h2>Your Information</h2>
+  <div class="field-row">
+    <div class="field"><label>Full name</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date of birth</label><input type="date"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label>Claim / application number (if you have one)</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Tracker start date</label><input type="date"></div>
+  </div>
+</div>
+
+<div class="steps">
+  <h2>How to use this tracker</h2>
+  <ol>
+    <li><b>Ask.</b> Ask your doctor (or clinic medical-records office) for a letter that describes your diagnosis, symptoms, treatment, and how your condition limits your ability to work.</li>
+    <li><b>Record it.</b> Add a row below the day you make the request, including the doctor's name and the date you asked.</li>
+    <li><b>Follow up.</b> If you do not hear back within about 7&ndash;10 business days, call the office and note the follow-up date.</li>
+    <li><b>File it.</b> When the letter arrives, save a copy and mark the status as "Received." Give a copy to your representative or keep it with your application file.</li>
+  </ol>
+</div>
+
+<div class="log-title">Doctor-Letter &amp; Records Requests</div>
+<p style="font-size:10.5px;color:var(--muted);margin:0 0 8px 0;">Add one row per request. Update the status as things move forward.</p>
+<table class="log">
+  <thead>
+    <tr>
+      <th style="width:11%">Date requested</th>
+      <th style="width:18%">Doctor / clinic / facility</th>
+      <th style="width:13%">Type of letter or records</th>
+      <th style="width:11%">Date needed by</th>
+      <th style="width:12%">Status</th>
+      <th style="width:13%">Follow-up date</th>
+      <th style="width:12%">Received date</th>
+      <th style="width:10%">In file?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+    <tr>
+      <td><input type="date"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td>
+      <td><select><option>Requested</option><option>Follow-up needed</option><option>Received</option><option>Not needed</option></select></td>
+      <td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="field-row" style="margin-bottom:4px;">
+  <div class="field"><label>Notes / next steps</label><textarea style="width:100%;border:1px solid var(--line);border-radius:4px;padding:5px 8px;font-size:11px;background:var(--paper-bg);" rows="3"></textarea></div>
+</div>
+
+<div class="signoff">
+  <div class="field"><label>Signature</label><input type="text" placeholder=""></div>
+  <div class="field"><label>Date</label><input type="date"></div>
+</div>
+
+<div class="no-print">
+  <button class="btn" onclick="window.print()">Print this page</button>
+  <span style="margin:0 8px;color:var(--muted);font-size:11px;">&middot;</span>
+  <a href="../README.md" style="color:var(--accent);text-decoration:none;font-size:11px;">Back to kit</a>
+</div>
+
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC. Free fillable and printable disability benefits paperwork kit. Education only &mdash; not medical advice. No account needed. Nothing here is filed with the Social Security Administration for you.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appeal Request Form - Free Disability Benefits Kit</title>
+<meta name="description" content="Free fillable, printable appeal request form for adults requesting reconsideration or a hearing for a Social Security disability benefits denial. Education only.">
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #2563eb;
+    --paper-bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Sans-serif;
+    color: var(--ink);
+    line-height: 1.5;
+    margin: 0;
+    padding: 18px 22px;
+    font-size: 12px;
+    background: #fafafa;
+  }
+  .kit-credit {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+  }
+  .kit-credit b { color: var(--ink); }
+  h1 {
+    font-size: 20px;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0 0 16px 0;
+  }
+  .notice {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    padding: 8px 10px;
+    font-size: 10.5px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  .notice b { color: #78350f; }
+  .patient-info {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    background: var(--paper-bg);
+  }
+  .patient-info h2 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  .field-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .field {
+    flex: 1 1 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .field label {
+    font-size: 9.5px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .field input {
+    font-size: 11.5px;
+    padding: 5px 8px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--paper-bg);
+    min-height: 30px;
+  }
+  .field input:focus { border-color: var(--accent); outline: 2px solid rgba(37,99,235,0.2); }
+  .form-title {
+    font-size: 13px;
+    margin: 16px 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  .choice {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    margin-right: 14px;
+    margin-bottom: 6px;
+  }
+  .choice input { width: 15px; height: 15px; margin: 0; cursor: pointer; }
+  .block {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    background: var(--paper-bg);
+    margin-bottom: 14px;
+    page-break-inside: avoid;
+  }
+  .block h3 {
+    font-size: 11.5px;
+    margin: 0 0 7px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px;
+  }
+  .block textarea, .block input[type="text"], .block input[type="date"] {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 11.5px;
+    background: var(--paper-bg);
+    font-family: inherit;
+  }
+  .block textarea { resize: vertical; min-height: 60px; }
+  .block input[type="text"]:focus, .block textarea:focus, .block input[type="date"]:focus { border-color: var(--accent); outline: 2px solid rgba(37,99,235,0.2); }
+  .two-col { display: flex; gap: 10px; flex-wrap: wrap; }
+  .two-col .half { flex: 1 1 260px; }
+  .statement {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    background: #f9fafb;
+    margin-bottom: 14px;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .signoff {
+    margin-top: 20px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .signoff .field { flex: 1 1 200px; }
+  footer {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 9px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer b { color: var(--ink); }
+  @media print {
+    body { background: white; padding: 0; font-size: 11px; }
+    .kit-credit { border-bottom: 1px solid #000; padding-bottom: 6px; margin-bottom: 12px; }
+    .notice, .block, .statement, input, textarea { background: white !important; color: #000 !important; border-color: #000 !important; }
+    .statement { border-color: #000 !important; page-break-inside: avoid; }
+    .block { border-color: #000 !important; page-break-inside: avoid; }
+    a { display: none; }
+    .no-print { display: none !important; }
+  }
+  .no-print { text-align: center; margin-top: 14px; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: #1d4ed8; }
+</style>
+</head>
+<body>
+
+<div class="kit-credit"><b>Asdale Dynamics, LLC</b> &middot; Free Disability Benefits Kit &middot; Education only &mdash; not medical advice</div>
+
+<h1>Appeal Request Form</h1>
+<p class="subtitle">Use this form to request reconsideration of a denied disability claim, or to request a hearing before an administrative law judge. Fill it in, print it, and send it with your appeal letter.</p>
+
+<div class="notice"><b>Education only.</b> This form helps you organize your appeal request. It is not legal advice and does not guarantee any benefit outcome. Appeal deadlines are strict&mdash;usually 60 days from the date on your denial letter. Check SSA.gov or speak with a representative or attorney.</div>
+
+<div class="patient-info">
+  <h2>Your Information</h2>
+  <div class="field-row">
+    <div class="field"><label>Full name</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date of birth</label><input type="date"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label>SSA claim / application number</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date of denial letter</label><input type="date"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label>Phone number</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date of this request</label><input type="date"></div>
+  </div>
+</div>
+
+<div class="form-title">What you are requesting</div>
+<div class="two-col">
+  <div class="half"><label class="choice"><input type="radio" name="appeal" value="recon"> Reconsideration</label></div>
+  <div class="half"><label class="choice"><input type="radio" name="appeal" value="hearing"> Hearing before an administrative law judge</label></div>
+  <div class="half"><label class="choice"><input type="radio" name="appeal" value="ac"> Appeals Council review</label></div>
+  <div class="half"><label class="choice"><input type="radio" name="appeal" value="other"> Other</label><input type="text" placeholder="specify" style="width:100%;margin-top:3px;"></div>
+</div>
+
+<div class="block">
+  <h3>Why you disagree with the decision</h3>
+  <p style="font-size:10.5px;color:var(--muted);margin:0 0 6px 0;">Explain briefly why you believe the denial was wrong.</p>
+  <textarea placeholder="Example: The decision did not account for my doctor's notes about my fatigue and pain, which prevent me from standing for more than ten minutes at a time."></textarea>
+</div>
+
+<div class="block">
+  <h3>New evidence you are submitting</h3>
+  <p style="font-size:10.5px;color:var(--muted);margin:0 0 6px 0;">List doctor letters, test results, hospital records, or your symptom log.</p>
+  <textarea placeholder="Example: Updated letter from Dr. Alvarez dated 03/10/2026; MRI results from City Hospital; 8-week symptom log."></textarea>
+</div>
+
+<div class="block">
+  <h3>How you want to be contacted</h3>
+  <div class="two-col">
+    <div class="half"><label class="choice"><input type="radio" name="contact" value="phone"> Phone</label></div>
+    <div class="half"><label class="choice"><input type="radio" name="contact" value="mail"> Mail</label></div>
+    <div class="half"><label class="choice"><input type="radio" name="contact" value="email"> Email</label></div>
+    <div class="half"><label class="choice"><input type="radio" name="contact" value="representative"> Through my representative</label></div>
+  </div>
+</div>
+
+<div class="statement">
+  <b>Important reminders:</b> File your appeal within the deadline shown on your denial letter (usually 60 days). Send it by certified mail with return receipt requested and keep a copy. Keep every envelope, letter, and receipt in one folder. If you miss the deadline, you may have to start a new application.
+</div>
+
+<div class="signoff">
+  <div class="field"><label>Signature</label><input type="text" placeholder=""></div>
+  <div class="field"><label>Date</label><input type="date"></div>
+</div>
+
+<div class="no-print">
+  <button class="btn" onclick="window.print()">Print this page</button>
+  <span style="margin:0 8px;color:var(--muted);font-size:11px;">&middot;</span>
+  <a href="../README.md" style="color:var(--accent);text-decoration:none;font-size:11px;">Back to kit</a>
+</div>
+
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC. Free fillable and printable disability benefits paperwork kit. Education only &mdash; not medical advice. No account needed. Nothing here is filed with the Social Security Administration for you.
+</footer>
+
+</body>
+</html>

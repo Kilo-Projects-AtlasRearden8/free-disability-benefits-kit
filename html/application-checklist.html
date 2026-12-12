@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application Checklist - Free Disability Benefits Kit</title>
+<meta name="description" content="Free fillable, printable disability benefits application checklist for adults applying for SSDI/SSI. Education only.">
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --accent: #2563eb;
+    --paper-bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.5;
+    margin: 0;
+    padding: 18px 22px;
+    font-size: 12.5px;
+    background: #fafafa;
+  }
+  .kit-credit {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+  }
+  .kit-credit b { color: var(--ink); }
+  h1 {
+    font-size: 20px;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 0 0 16px 0;
+  }
+  .notice {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    padding: 8px 10px;
+    font-size: 10.5px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  .notice b { color: #78350f; }
+  .patient-info {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    background: var(--paper-bg);
+  }
+  .patient-info h2 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 4px;
+  }
+  .field-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .field {
+    flex: 1 1 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .field label {
+    font-size: 9.5px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .field input {
+    font-size: 11.5px;
+    padding: 5px 8px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--paper-bg);
+    min-height: 30px;
+  }
+  .field input:focus { border-color: var(--accent); outline: 2px solid rgba(37,99,235,0.2); }
+  .phase {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-bottom: 14px;
+    background: var(--paper-bg);
+    page-break-inside: avoid;
+  }
+  .phase .phase-head {
+    background: #f3f4f6;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--line);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: var(--ink);
+  }
+  .phase ul { margin: 0; padding: 10px 12px 12px 12px; list-style: none; }
+  .phase li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 11.5px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .phase li:last-child { border-bottom: none; }
+  .phase input[type="checkbox"] {
+    width: 15px; height: 15px; margin-top: 2px; flex-shrink: 0; cursor: pointer;
+  }
+  .phase li b { color: var(--accent); }
+  .phase li span.note {
+    color: var(--muted);
+    font-size: 10px;
+    display: block;
+    margin-top: 2px;
+  }
+  .datebox {
+    display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap;
+  }
+  .signoff {
+    margin-top: 20px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .signoff .field { flex: 1 1 200px; }
+  footer {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 9px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer b { color: var(--ink); }
+  @media print {
+    body { background: white; padding: 0; font-size: 11px; }
+    .kit-credit { border-bottom: 1px solid #000; padding-bottom: 6px; margin-bottom: 12px; }
+    .notice, input { background: white !important; color: #000 !important; border-color: #000 !important; }
+    .phase { border-color: #000 !important; page-break-inside: avoid; }
+    .phase .phase-head { background: #e5e7eb !important; border-color: #000 !important; color: #000; }
+    .phase li { border-color: #000 !important; }
+    input[type="checkbox"] { border: 1px solid #000; }
+    a { display: none; }
+    .no-print { display: none !important; }
+  }
+  .no-print { text-align: center; margin-top: 14px; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: #1d4ed8; }
+</style>
+</head>
+<body>
+
+<div class="kit-credit"><b>Asdale Dynamics, LLC</b> &middot; Free Disability Benefits Kit &middot; Education only &mdash; not medical advice</div>
+
+<h1>Disability Benefits Application Checklist</h1>
+<p class="subtitle">A step-by-step checklist for applying for Social Security disability benefits (SSDI or SSI). Print it and check items off as you complete them.</p>
+
+<div class="notice"><b>Education only.</b> This checklist helps you organize your own application. It is not legal or medical advice and does not guarantee any benefit outcome. Deadlines and rules can change; check SSA.gov or speak with a representative.</div>
+
+<div class="patient-info">
+  <h2>Your Information</h2>
+  <div class="field-row">
+    <div class="field"><label>Full name</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date of birth</label><input type="date"></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label>Social Security number (keep this page private)</label><input type="text" placeholder=""></div>
+    <div class="field"><label>Date you started this checklist</label><input type="date"></div>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="phase-head">Phase 1 &mdash; Get ready to apply</div>
+  <ul>
+    <li><input type="checkbox"><b>Gather your personal records</b><span class="note">Birth certificate, Social Security card, proof of U.S. citizenship or lawful presence if required.</span></li>
+    <li><input type="checkbox"><b>List your doctors, clinics, and hospitals</b><span class="note">Include names, addresses, phone numbers, and dates of treatment.</span></li>
+    <li><input type="checkbox"><b>List your medicines</b><span class="note">Include dosages, who prescribed them, and side effects.</span></li>
+    <li><input type="checkbox"><b>List your jobs over the last 15 years</b><span class="note">Include dates, duties, and why you had to stop or cut back.</span></li>
+    <li><input type="checkbox"><b>Start a symptom log</b><span class="note">Use the Symptom Log page in this kit to write down daily symptoms and severity.</span></li>
+    <li><input type="checkbox"><b>Decide how to apply</b><span class="note">Online at SSA.gov, by phone at 1-800-772-1213, or in person at your local Social Security office.</span></li>
+  </ul>
+</div>
+
+<div class="phase">
+  <div class="phase-head">Phase 2 &mdash; Complete the application</div>
+  <ul>
+    <li><input type="checkbox"><b>Fill out the disability application</b><span class="note">Answer every question. If something does not apply, write "N/A" rather than leaving it blank.</span></li>
+    <li><input type="checkbox"><b>Describe how your condition limits work</b><span class="note">Be specific about sitting, standing, lifting, concentrating, and interacting with others.</span></li>
+    <li><input type="checkbox"><b>Give permission for medical records</b><span class="note">Sign SSA release forms so SSA can request your medical records directly.</span></li>
+    <li><input type="checkbox"><b>Ask your doctors for supporting letters</b><span class="note">Use the Doctor-Letter Tracker page in this kit to track requests and receipt.</span></li>
+    <li><input type="checkbox"><b>Review before submitting</b><span class="note">Double-check names, dates, and numbers against your records.</span></li>
+    <li><input type="checkbox"><b>Submit and save confirmation</b><span class="note">Save or print the submission confirmation and note the date below.</span></li>
+  </ul>
+  <div class="datebox">
+    <div class="field" style="flex:1 1 220px;"><label>Application submitted on</label><input type="date"></div>
+    <div class="field" style="flex:1 1 220px;"><label>Confirmation / receipt number</label><input type="text" placeholder=""></div>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="phase-head">Phase 3 &mdash; After you apply</div>
+  <ul>
+    <li><input type="checkbox"><b>Track your claim status</b><span class="note">Check online at SSA.gov or call your local office.</span></li>
+    <li><input type="checkbox"><b>Respond to SSA requests quickly</b><span class="note">If SSA asks for more records or an exam, reply by the date they give you.</span></li>
+    <li><input type="checkbox"><b>Attend any consultative exam</b><span class="note">If SSA schedules you with one of their doctors, go to the appointment.</span></li>
+    <li><input type="checkbox"><b>Keep copies of everything</b><span class="note">Keep a folder with every form, letter, and envelope you send or receive.</span></li>
+    <li><input type="checkbox"><b>Note any deadlines</b><span class="note">Appeals usually must be filed within 60 days of a decision letter. Mark your calendar.</span></li>
+  </ul>
+</div>
+
+<div class="phase">
+  <div class="phase-head">Phase 4 &mdash; If you are denied</div>
+  <ul>
+    <li><input type="checkbox"><b>Read the denial letter carefully</b><span class="note">It explains why SSA denied the claim and your appeal deadline.</span></li>
+    <li><input type="checkbox"><b>Decide your appeal level</b><span class="note">Reconsideration, hearing before an administrative law judge, Appeals Council, or federal court.</span></li>
+    <li><input type="checkbox"><b>File your appeal on time</b><span class="note">Use the Appeal Templates page in this kit as a starting point.</span></li>
+    <li><input type="checkbox"><b>Consider a representative</b><span class="note">A disability attorney or advocate can help, especially at a hearing. Many work on contingency.</span></li>
+  </ul>
+</div>
+
+<div class="signoff">
+  <div class="field"><label>Signature</label><input type="text" placeholder=""></div>
+  <div class="field"><label>Date</label><input type="date"></div>
+</div>
+
+<div class="no-print">
+  <button class="btn" onclick="window.print()">Print this page</button>
+  <span style="margin:0 8px;color:var(--muted);font-size:11px;">&middot;</span>
+  <a href="../README.md" style="color:var(--accent);text-decoration:none;font-size:11px;">Back to kit</a>
+</div>
+
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC. Free fillable and printable disability benefits paperwork kit. Education only &mdash; not medical advice. No account needed. Nothing here is filed with the Social Security Administration for you.
+</footer>
+
+</body>
+</html>
